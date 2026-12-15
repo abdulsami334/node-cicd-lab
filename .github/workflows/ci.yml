@@ -5,6 +5,10 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+
+env:
+  APP_ENV: staging
 
 jobs:
   build:
@@ -59,7 +63,11 @@ jobs:
           test -f deployment/package.json
           echo "Deployment files verified successfully."
 
+      - name: Print Deployment Environment
+        run: echo "Deploying to ${{ env.APP_ENV }} environment"
+
       - name: Start Deployed Application
         working-directory: deployment
         run: |
           node app.js
+
