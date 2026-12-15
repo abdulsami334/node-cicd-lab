@@ -10,3 +10,5 @@ build and deployment using GitHub Actions.
 - `npm start` - run the application
 - `npm test` - run automated tests
 - `npm run build` - build the application into dist/
+
+Dependency caching is enabled in the CI pipeline.
