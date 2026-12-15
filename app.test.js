@@ -35,7 +35,7 @@ test('Student course should be correct', () => {
         semester: 6
     };
     const result = getStudentInfo(student);
-    assert.strictEqual(result.course, 'Computer Science');
+    assert.strictEqual(result.course, 'Wrong Course');
 });
 
 // Test Case 4: Verify student semester
